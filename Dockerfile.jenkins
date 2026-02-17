@@ -1,0 +1,10 @@
+FROM jenkins/jenkins:lts
+
+USER root
+
+RUN apt-get update || true
+RUN apt-get install -y docker.io make g++ curl || true
+
+USER jenkins
+
+
